@@ -59,11 +59,11 @@ const Contact = () => {
             <div>
               <p className={labelCls}>Direct</p>
               <ul className="mt-6 space-y-4">
-                <li className="flex justify-between gap-4 border-b hairline pb-3">
+                <li className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b hairline pb-3">
                   <span className="font-mono text-xs uppercase tracking-[0.16em] text-foreground/45">Email</span>
                   <a href="mailto:thomasgeigernc@gmail.com" className="text-foreground hover:text-accent transition-colors">thomasgeigernc@gmail.com</a>
                 </li>
-                <li className="flex justify-between gap-4 border-b hairline pb-3">
+                <li className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b hairline pb-3">
                   <span className="font-mono text-xs uppercase tracking-[0.16em] text-foreground/45">Location</span>
                   <span className="text-foreground">Raleigh, NC</span>
                 </li>
@@ -73,11 +73,11 @@ const Contact = () => {
             <div>
               <p className={labelCls}>Elsewhere</p>
               <ul className="mt-6 space-y-4">
-                <li className="flex justify-between gap-4 border-b hairline pb-3">
+                <li className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b hairline pb-3">
                   <span className="font-mono text-xs uppercase tracking-[0.16em] text-foreground/45">LinkedIn</span>
                   <a href="https://www.linkedin.com/in/tomgeigernc" target="_blank" rel="noreferrer" className="text-foreground hover:text-accent transition-colors">linkedin.com/in/tomgeigernc</a>
                 </li>
-                <li className="flex justify-between gap-4 border-b hairline pb-3">
+                <li className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b hairline pb-3">
                   <span className="font-mono text-xs uppercase tracking-[0.16em] text-foreground/45">GitHub</span>
                   <a href="https://github.com/TomGeiger" target="_blank" rel="noreferrer" className="text-foreground hover:text-accent transition-colors">github.com/TomGeiger</a>
                 </li>
