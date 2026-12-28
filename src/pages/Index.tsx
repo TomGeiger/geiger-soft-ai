@@ -7,14 +7,14 @@ import { projects } from "@/data/projects";
 
 const stackBlocks = [
   { label: "AI", items: "Claude API · MCP Servers · RAG Pipelines" },
-  { label: "Voice", items: "SignalWire · SWAIG · Rime TTS" },
-  { label: "Web", items: "React · TypeScript · Vite" },
+  { label: "Voice", items: "Vapi · SignalWire · SWAIG · Rime TTS · Twilio" },
+  { label: "Web", items: "React · TypeScript · Vite · Supabase" },
   { label: "Domain", items: "IUL · Insurance · Agent Tooling" },
 ];
 
 const pastClients = "Ford Motor Co. · MetLife Japan · Genworth Financial · Willkie Farr";
 
-const engagements: Array<{ name: string; body: string; href?: string }> = [
+const engagements: Array<{ name: string; body: string; href?: string; status?: string }> = [
   {
     name: "TenXTL",
     body: "Sustainability technology. Code analysis, developer training platform, Data Platform API architecture proposal. Built the complete TenXTL Developer Academy — a 14-module React/TypeScript/Tailwind training site.",
@@ -36,7 +36,8 @@ const engagements: Array<{ name: string; body: string; href?: string }> = [
   },
   {
     name: "Clarity Connect Psychiatry",
-    body: "Marketing and patient acquisition site for a telehealth psychiatric practice serving NC and KS. Multi-page React/TypeScript/Vite build with provider credentials, eight-condition services overview, educational resources, and Headway appointment scheduling. SEO-optimized with structured data schemas and HIPAA-compliant GA4 (IP anonymization, advertising features disabled).",
+    status: "Original site by Tom · later moved to WordPress",
+    body: "Tom built the original marketing and patient acquisition site for this telehealth psychiatric practice serving NC and KS. It has since moved to WordPress under a separate vendor, and Tom does not currently maintain it. The original was a multi-page React/TypeScript/Vite build with provider credentials, eight-condition services overview, educational resources, and Headway appointment scheduling. SEO-optimized with structured data schemas and HIPAA-compliant GA4 (IP anonymization, advertising features disabled).",
     href: "https://clarityconnectpllc.com",
   },
 ];
@@ -70,14 +71,14 @@ const Index = () => {
 
         <div className="container relative grid gap-16 py-24 lg:grid-cols-5 lg:py-32">
           <div className="lg:col-span-3 animate-fade-in">
-            <TerminalLabel cursor>ai-tools-for-financial-services</TerminalLabel>
+            <TerminalLabel cursor>ai-mcp-voice-agent-developer</TerminalLabel>
             <h1 className="mt-8 font-display font-bold leading-[1.02] text-5xl sm:text-6xl lg:text-7xl">
               Production AI,
               <br />
               <span className="text-gradient">Built to Ship.</span>
             </h1>
             <p className="mt-8 max-w-xl text-lg font-light text-foreground/62 leading-relaxed">
-              MCP servers, voice AI agents, and SaaS platforms — engineered for insurance and financial services with 30 years of full-stack depth behind every deployment.
+              AI agents, MCP servers, voice AI, and custom CRM platforms for SaaS, B2B, and professional-services businesses — with 30+ years of full-stack depth and deep experience in financial services and regulated industries.
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <CtaButton to="/work" variant="primary">See My Work</CtaButton>
@@ -109,25 +110,25 @@ const Index = () => {
       <section className="container py-24 lg:py-32">
         <TerminalLabel>what-i-build</TerminalLabel>
         <h2 className="mt-6 font-display font-semibold text-4xl lg:text-5xl max-w-3xl">
-          Four production builds. One specialty.
+          Selected builds. Honest about where each one stands.
         </h2>
         <p className="mt-6 max-w-2xl text-foreground/62 text-lg font-light">
-          Geigersoft is independent technical consulting focused on the intersection of AI and financial services. The builds below are live or in active development.
+          I'm Thomas Geiger, an independent software and AI consultant building AI agents, MCP servers, voice AI, and custom CRM platforms. My deepest domain experience is in financial services, insurance, and other regulated industries, and the same engineering approach carries over to general SaaS and business-automation work.
         </p>
 
         <div className="mt-16 grid gap-px bg-accent/10 sm:grid-cols-2 border hairline auto-rows-fr items-stretch">
           {projects.map((p) => (
             <article
               key={p.id}
-              className="relative bg-background p-8 lg:p-10 group overflow-hidden transition-colors hover:bg-surface flex flex-col h-full"
+              className="relative bg-background p-8 lg:p-10 group overflow-hidden transition-colors hover:bg-surface flex flex-col h-full sm:first:col-span-2"
             >
               <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity">
                 <NodeGraph opacity={0.12} seed={Number(p.num) * 11} nodeCount={14} />
               </div>
               <div className="relative flex flex-col flex-1">
-                <div className="flex items-start justify-between gap-4">
+                <div className="flex flex-col items-start gap-3">
                   <h3 className="font-display font-semibold text-2xl">{p.name}</h3>
-                  <span className="shrink-0 font-mono text-[10px] uppercase tracking-[0.16em] text-accent border hairline-strong px-2.5 py-1 rounded-sm">
+                  <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-accent border hairline-strong px-2.5 py-1 rounded-sm">
                     {p.status}
                   </span>
                 </div>
@@ -183,6 +184,11 @@ const Index = () => {
                     aria-hidden
                   />
                 )}
+                {e.status && (
+                  <span className="mt-3 inline-block font-mono text-[10px] uppercase tracking-[0.16em] text-accent border hairline-strong px-2.5 py-1 rounded-sm">
+                    {e.status}
+                  </span>
+                )}
                 <p className="mt-4 text-foreground/62 leading-relaxed text-sm">{e.body}</p>
               </>
             );
@@ -212,10 +218,10 @@ const Index = () => {
         <div className="container relative py-24 lg:py-32">
           <TerminalLabel>next-steps</TerminalLabel>
           <h2 className="mt-6 font-display font-semibold text-4xl lg:text-5xl max-w-3xl leading-[1.05]">
-            Building something at the intersection of finance and AI?
+            Building an AI agent, voice assistant, MCP server, or custom platform?
           </h2>
           <p className="mt-6 max-w-2xl text-foreground/62 text-lg font-light">
-            Available for technical engagements — particularly AI/LLM development, MCP server work, voice AI, and full-stack builds for financial services firms.
+            Available for technical engagements — AI/LLM development, MCP servers, voice AI, custom CRMs, and full-stack builds for SaaS, B2B, and professional-services businesses, including financial services.
           </p>
           <div className="mt-10">
             <CtaButton to="/contact">Start a Conversation</CtaButton>

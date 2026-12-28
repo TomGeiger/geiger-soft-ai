@@ -1,8 +1,8 @@
-# Geigersoft — Consulting Practice Website
+# Thomas Geiger — Portfolio Website
 
-> The marketing site for **Geigersoft Consulting** — independent technical consulting at the intersection of AI and financial services.
+> Portfolio of **Thomas Geiger**, Independent Software & AI Consultant — AI, MCP & Voice Agent Developer | Senior Full-Stack & CRM Architect.
 
-🌐 **Live:** [geigersoft.com](https://geigersoft.com)
+🌐 **Live:** [geiger-soft-ai.vercel.app](https://geiger-soft-ai.vercel.app/)
 
 ![Stack](https://img.shields.io/badge/React-080E1A?style=flat-square&logo=react&logoColor=00C8E0)
 ![Stack](https://img.shields.io/badge/TypeScript-080E1A?style=flat-square&logo=typescript&logoColor=00C8E0)
@@ -14,11 +14,11 @@
 
 ## `// what-this-is`
 
-A four-page consulting site for [Thomas Geiger](https://www.linkedin.com/in/tomgeigernc/) — software engineer & financial technologist building AI/MCP tools for insurance professionals.
+A four-page portfolio site for [Thomas Geiger](https://www.linkedin.com/in/tomgeigernc) — senior full-stack engineer building AI agents, MCP servers, voice AI, and custom CRM platforms for SaaS, B2B, and professional-services businesses, with deep experience in financial services and regulated industries.
 
 **Pages**
 - `/` — Home with current builds, capabilities, and recent engagements
-- `/work` — Deep-dive on the four current builds (Voice Coach, IUL Pro Analyzer, ClearCount, Trusted Future)
+- `/work` — Deep-dive on five builds (Horizon Capital Platform, ClearCount, Personal Call Screener, IUL Pro Analyzer, TTF Fast Start Voice Coach)
 - `/about` — Career arc, core capabilities, education, and working philosophy
 - `/contact` — Direct contact info plus a contact form
 
@@ -32,8 +32,10 @@ styling      Tailwind CSS (custom theme tokens)
 routing      React Router
 build        Vite
 deploy       Vercel (auto-deploy from main)
-domain       Namecheap → Vercel DNS
+url          geiger-soft-ai.vercel.app
 ```
+
+The featured builds also draw on Vapi, Twilio, SignalWire, and Supabase; those are not dependencies of this site.
 
 ---
 
@@ -63,7 +65,7 @@ The site uses a custom visual language — **"Signal & Precision"** — built ar
 - **Node graph backgrounds** — subtle SVG with cyan dots connected by hairline edges (low opacity)
 - **Terminal-style labels** — `// section-label` mono text used as section eyebrows
 - **Hairline borders** — 1px at very low cyan opacity for dividers and card edges
-- **Cyan dot brand mark** — small solid cyan circle preceding the GEIGERSOFT wordmark in nav
+- **Cyan dot brand mark** — small solid cyan circle preceding the THOMAS GEIGER wordmark in nav
 - **Gradient text accent** — applied to one phrase per page maximum, never to UI
 
 The site is **dark-mode by default**. There is no light mode toggle — the dark mode is the brand.
@@ -74,8 +76,8 @@ The site is **dark-mode by default**. There is no light mode toggle — the dark
 
 ```bash
 # clone
-git clone https://github.com/TomGeiger/geigersoft-site.git
-cd geigersoft-site
+git clone https://github.com/TomGeiger/geiger-soft-ai.git
+cd geiger-soft-ai
 
 # install
 npm install
@@ -104,28 +106,19 @@ GitHub (this repo)
    ↓
 Vercel (build + deploy)
    ↓
-geigersoft.com (custom domain via Namecheap DNS)
+geiger-soft-ai.vercel.app
 ```
 
 ### Environment variables
 
-None required for v1. If/when the contact form is wired up via Resend, the following will be added in Vercel:
-- `RESEND_API_KEY` — server-only, set in Vercel Project Settings → Environment Variables
-
-### Domain configuration
-
-The custom domain is configured at the registrar with:
-- `A` record on `@` → `76.76.21.21`
-- `CNAME` record on `www` → `cname.vercel-dns.com`
-
-SSL is issued automatically by Vercel via Let's Encrypt.
+- `RESEND_API_KEY` — server-only, used by `api/contact.ts`; set in Vercel Project Settings → Environment Variables
 
 ---
 
 ## `// project-structure`
 
 ```
-geigersoft-site/
+geiger-soft-ai/
 ├── public/                  Static assets
 ├── src/
 │   ├── components/          Shared UI (Nav, Footer, Cards, etc.)
@@ -145,7 +138,7 @@ geigersoft-site/
 
 - [x] **v1.0** — Initial four-page site
 - [ ] **v1.1** — Centered Capabilities grid (About page)
-- [ ] **v1.2** — Wire up the contact form (Resend)
+- [x] **v1.2** — Wire up the contact form (Resend)
 - [ ] **v1.3** — OG image and meta tags for link previews
 - [ ] **v2.0** — Add a writing/insights section (long-form posts on AI/MCP work)
 - [ ] **v2.1** — Case studies for completed engagements
@@ -156,19 +149,19 @@ geigersoft-site/
 
 | | |
 | :--- | :--- |
-| 🌐 Website | [geigersoft.com](https://geigersoft.com) |
-| 💼 LinkedIn | [linkedin.com/in/tomgeigernc](https://www.linkedin.com/in/tomgeigernc/) |
+| 🌐 Website | [geiger-soft-ai.vercel.app](https://geiger-soft-ai.vercel.app/) |
+| 💼 LinkedIn | [linkedin.com/in/tomgeigernc](https://www.linkedin.com/in/tomgeigernc) |
 | 🐙 GitHub | [github.com/TomGeiger](https://github.com/TomGeiger) |
-| 📨 Email | [tom.geiger@me.com](mailto:tom.geiger@me.com) |
+| 📨 Email | [thomasgeigernc@gmail.com](mailto:thomasgeigernc@gmail.com) |
 | 📍 Location | Raleigh, NC |
 
 ---
 
 ## `// license`
 
-This repository is the source code for a personal/professional consulting practice website. The code is published openly as a portfolio artifact — feel free to read it, learn from it, or take inspiration. **Please do not clone it as-is for your own consulting site.** The brand identity, copy, and project descriptions belong to Geigersoft Consulting.
+This repository is the source code for a personal portfolio website. The code is published openly as a portfolio artifact — feel free to read it, learn from it, or take inspiration. **Please do not clone it as-is for your own portfolio.** The brand identity, copy, and project descriptions belong to Thomas Geiger.
 
-If you'd like to chat about a similar build for your own practice, [get in touch](mailto:tom.geiger@me.com).
+If you'd like to chat about a similar build for your own practice, [get in touch](mailto:thomasgeigernc@gmail.com).
 
 ---
 

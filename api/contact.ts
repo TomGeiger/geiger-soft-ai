@@ -2,7 +2,16 @@ import { Resend } from "resend";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
-export default async function handler(req: any, res: any) {
+interface ContactRequest {
+  method?: string;
+  body?: { name?: string; email?: string; company?: string; message?: string };
+}
+
+interface ContactResponse {
+  status(code: number): { json(body: unknown): unknown };
+}
+
+export default async function handler(req: ContactRequest, res: ContactResponse) {
   if (req.method !== "POST") {
     return res.status(405).json({ error: "Method not allowed" });
   }
@@ -14,11 +23,11 @@ export default async function handler(req: any, res: any) {
   }
 
   try {
-    await resend.emails.send({
-      from: "Geigersoft Contact <onboarding@resend.dev>",
-      to: "tom.geiger@me.com",
+    const { error } = await resend.emails.send({
+      from: "Thomas Geiger Contact <onboarding@resend.dev>",
+      to: "thomasgeigernc@gmail.com",
       replyTo: email,
-      subject: `Geigersoft inquiry — ${name}`,
+      subject: `Portfolio inquiry — ${name}`,
       text: [
         `Name: ${name}`,
         `Email: ${email}`,
@@ -27,6 +36,9 @@ export default async function handler(req: any, res: any) {
         message,
       ].join("\n"),
     });
+
+    // The SDK reports rejected sends in the result instead of throwing.
+    if (error) throw error;
 
     return res.status(200).json({ success: true });
   } catch (err) {

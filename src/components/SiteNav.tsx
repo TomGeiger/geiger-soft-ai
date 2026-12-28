@@ -35,7 +35,7 @@ export const SiteNav = () => {
         <Link to="/" className="flex items-center gap-2.5 group">
           <span className="block h-2 w-2 rounded-full bg-accent shadow-[0_0_12px_hsl(var(--accent)/0.6)]" />
           <span className="font-display text-sm font-semibold uppercase tracking-[0.22em] text-foreground">
-            Geigersoft
+            Thomas Geiger
           </span>
         </Link>
 
