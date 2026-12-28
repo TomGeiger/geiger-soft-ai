@@ -386,6 +386,8 @@ Available for AI/LLM development, MCP servers, voice AI, custom CRM platforms, a
 
 ---
 
+No contact form: visitors reach out by email or LinkedIn.
+
 ### Direct Contact
 
 | Channel | Info |

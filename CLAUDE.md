@@ -37,7 +37,7 @@ When making changes, work within this stack. Do not introduce new frameworks, CS
 /             Home — hero, what-i-build (5 cards), approach, recent work, CTA
 /work         Work — deep dive on the 5 current builds with anchor nav
 /about        About — career arc, capabilities grid, education, philosophy
-/contact      Contact — direct info column + contact form
+/contact      Contact — direct email, location, LinkedIn, and GitHub (no form)
 ```
 
 Nav and Footer are persistent across all four pages. They live in shared `Layout` and component files under `src/components/`.
@@ -66,7 +66,7 @@ The site is **dark mode by default**. There is no light mode toggle. Do not add 
 ### Typography
 
 - **Display & body:** Space Grotesk (weights 300, 400, 600, 700). Use `tracking-tight` (`-0.02em`) on large headings.
-- **Mono / labels / terminal aesthetic:** JetBrains Mono (weight 400). Use for `// section-label` eyebrows, code-style listings, status pills, and form field labels.
+- **Mono / labels / terminal aesthetic:** JetBrains Mono (weight 400). Use for `// section-label` eyebrows, code-style listings, status pills, and contact labels.
 
 Both fonts are loaded via Google Fonts with `font-display: swap`. Do not swap fonts without explicit approval.
 
@@ -185,14 +185,13 @@ npm run preview
 
 **Deployments:** Auto-deploy on push to `main`. Vercel triggers within ~60 seconds. To preview a change before merging, push to a branch — Vercel creates a preview URL automatically.
 
-**Environment variables:** `RESEND_API_KEY` (contact form), set in Vercel Project Settings.
+**Environment variables:** None.
 
 ---
 
 ## Roadmap (open items)
 
 - [ ] **v1.1** — Center the Capabilities grid bottom row on the About page (currently has trailing empty cell)
-- [x] **v1.2** — Wire up the contact form via Resend (Vercel serverless function under `/api/contact`)
 - [ ] **v1.3** — OG image and meta tags for link previews (Twitter, LinkedIn, etc.)
 - [ ] **v2.0** — Add a writing/insights section (long-form posts on AI/MCP work)
 - [ ] **v2.1** — Case studies for completed engagements
@@ -201,9 +200,9 @@ When picking up work, prefer items higher in the list unless the user requests o
 
 ---
 
-## Contact form notes
+## Contact page notes
 
-The form on `/contact` POSTs to `api/contact.ts`, a Vercel serverless function that sends through Resend to `thomasgeigernc@gmail.com` using `RESEND_API_KEY`. The sender is the shared `onboarding@resend.dev` address, which Resend only delivers to the email of the account that owns the API key.
+`/contact` offers direct email (`thomasgeigernc@gmail.com`), Raleigh, NC, LinkedIn, and GitHub. There is deliberately no form and no backend; do not add one without Tom's go-ahead.
 
 ---
 
