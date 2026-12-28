@@ -23,11 +23,11 @@ export default async function handler(req: ContactRequest, res: ContactResponse)
   }
 
   try {
-    await resend.emails.send({
-      from: "Geigersoft Contact <onboarding@resend.dev>",
-      to: "tom.geiger@me.com",
+    const { error } = await resend.emails.send({
+      from: "Thomas Geiger Contact <onboarding@resend.dev>",
+      to: "thomasgeigernc@gmail.com",
       replyTo: email,
-      subject: `Geigersoft inquiry — ${name}`,
+      subject: `Portfolio inquiry — ${name}`,
       text: [
         `Name: ${name}`,
         `Email: ${email}`,
@@ -36,6 +36,9 @@ export default async function handler(req: ContactRequest, res: ContactResponse)
         message,
       ].join("\n"),
     });
+
+    // The SDK reports rejected sends in the result instead of throwing.
+    if (error) throw error;
 
     return res.status(200).json({ success: true });
   } catch (err) {
