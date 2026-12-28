@@ -2,7 +2,16 @@ import { Resend } from "resend";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
-export default async function handler(req: any, res: any) {
+interface ContactRequest {
+  method?: string;
+  body?: { name?: string; email?: string; company?: string; message?: string };
+}
+
+interface ContactResponse {
+  status(code: number): { json(body: unknown): unknown };
+}
+
+export default async function handler(req: ContactRequest, res: ContactResponse) {
   if (req.method !== "POST") {
     return res.status(405).json({ error: "Method not allowed" });
   }
