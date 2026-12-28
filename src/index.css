@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Geigersoft Consulting — "Signal & Precision" design system.
+/* Thomas Geiger portfolio — "Signal & Precision" design system.
    Dark by default. All tokens HSL for Tailwind theming. */
 
 @layer base {

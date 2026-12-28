@@ -8,7 +8,7 @@ const capabilities = [
   {
     icon: Brain,
     title: "AI & LLM Engineering",
-    body: "Claude API integration, prompt engineering, agentic workflows. Built and shipped MCP servers including a 25-tool IUL policy analysis platform. Daily user of Claude Code and AI-augmented development workflows.",
+    body: "Claude API integration, prompt engineering, agentic workflows. Voice AI with Vapi, Twilio, and SignalWire. Built MCP servers including a 25+ tool IUL policy analysis server (independent R&D / demo). Daily user of Claude Code and AI-augmented development workflows.",
   },
   {
     icon: Code2,
@@ -18,7 +18,7 @@ const capabilities = [
   {
     icon: Server,
     title: "Backend & Enterprise",
-    body: ".NET / C# / ASP.NET MVC / Web API, Node.js, Python. REST and OData API design. SQL Server, Azure SQL, MongoDB, RavenDB.",
+    body: ".NET / C# / ASP.NET MVC / Web API, Node.js, Python, Supabase. REST and OData API design. SQL Server, Azure SQL, MongoDB, RavenDB.",
   },
   {
     icon: Cloud,
@@ -54,7 +54,7 @@ const About = () => {
             30 years of building. <span className="text-gradient">Three decades of shipping.</span>
           </h1>
           <p className="mt-8 max-w-2xl text-lg text-foreground/62 font-light leading-relaxed">
-            I'm Thomas Geiger — a senior software engineer based in Raleigh, NC. I've spent three decades shipping production software across enterprise, regulated industries, and now AI for financial services. Geigersoft is how I do that work today: independent, hands-on, and deeply technical.
+            I'm Thomas Geiger — an independent software and AI consultant based in Raleigh, NC. I've spent three decades shipping production software, and now build AI agents, MCP servers, voice AI, and custom CRM platforms for SaaS, B2B, and professional-services businesses. Independent, hands-on, and deeply technical.
           </p>
         </div>
       </section>
@@ -76,7 +76,7 @@ const About = () => {
               Along the way I founded multiple ventures, including a software consultancy specializing in FDA 21 CFR Part 11–compliant pharmaceutical applications. Regulated industries taught me how to think about provenance, signatures, and the audit trail beneath everything an application does.
             </p>
             <p>
-              Today, Geigersoft is focused at the intersection of AI and financial services — building MCP servers, voice agents, and SaaS platforms backed by deep insurance domain expertise. The tools change. The discipline of shipping real, trustworthy software does not.
+              Today, I work as an independent software and AI consultant, building AI agents, MCP servers, voice AI, and custom CRM platforms for SaaS, B2B, and professional-services businesses — backed by deep experience in financial services, insurance, and regulated industries. The tools change. The discipline of shipping real, trustworthy software does not.
             </p>
           </div>
         </div>

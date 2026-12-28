@@ -26,7 +26,7 @@ const Contact = () => {
       toast.success("Message sent — I'll be in touch within one business day.");
       setForm({ name: "", email: "", company: "", message: "" });
     } catch {
-      toast.error("Something went wrong. Try emailing tom.geiger@me.com directly.");
+      toast.error("Something went wrong. Try emailing thomasgeigernc@gmail.com directly.");
     } finally {
       setSubmitting(false);
     }
@@ -47,7 +47,7 @@ const Contact = () => {
             Let's <span className="text-gradient">talk.</span>
           </h1>
           <p className="mt-8 max-w-2xl text-lg text-foreground/62 font-light leading-relaxed">
-            Available for AI/LLM development, MCP server work, voice AI engineering, and full-stack builds for financial services firms. Also open to senior engineering and technical leadership roles.
+            Available for AI/LLM development, MCP servers, voice AI, custom CRM platforms, and full-stack builds for SaaS, B2B, and professional-services businesses, including financial services. Also open to senior engineering and technical leadership roles.
           </p>
         </div>
       </section>
@@ -61,11 +61,7 @@ const Contact = () => {
               <ul className="mt-6 space-y-4">
                 <li className="flex justify-between gap-4 border-b hairline pb-3">
                   <span className="font-mono text-xs uppercase tracking-[0.16em] text-foreground/45">Email</span>
-                  <a href="mailto:tom.geiger@me.com" className="text-foreground hover:text-accent transition-colors">tom.geiger@me.com</a>
-                </li>
-                <li className="flex justify-between gap-4 border-b hairline pb-3">
-                  <span className="font-mono text-xs uppercase tracking-[0.16em] text-foreground/45">Phone</span>
-                  <a href="tel:+19192710609" className="text-foreground hover:text-accent transition-colors">(919) 271-0609</a>
+                  <a href="mailto:thomasgeigernc@gmail.com" className="text-foreground hover:text-accent transition-colors">thomasgeigernc@gmail.com</a>
                 </li>
                 <li className="flex justify-between gap-4 border-b hairline pb-3">
                   <span className="font-mono text-xs uppercase tracking-[0.16em] text-foreground/45">Location</span>
@@ -79,7 +75,7 @@ const Contact = () => {
               <ul className="mt-6 space-y-4">
                 <li className="flex justify-between gap-4 border-b hairline pb-3">
                   <span className="font-mono text-xs uppercase tracking-[0.16em] text-foreground/45">LinkedIn</span>
-                  <a href="https://linkedin.com/in/tomgeigernc" target="_blank" rel="noreferrer" className="text-foreground hover:text-accent transition-colors">linkedin.com/in/tomgeigernc</a>
+                  <a href="https://www.linkedin.com/in/tomgeigernc" target="_blank" rel="noreferrer" className="text-foreground hover:text-accent transition-colors">linkedin.com/in/tomgeigernc</a>
                 </li>
                 <li className="flex justify-between gap-4 border-b hairline pb-3">
                   <span className="font-mono text-xs uppercase tracking-[0.16em] text-foreground/45">GitHub</span>

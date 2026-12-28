@@ -1,3 +1,5 @@
+> Historical May 2026 audit; it predates the December 2026 positioning refresh.
+
 Good timing on this audit — there are some real gaps. Let me work through it surface by surface.
 
 ---

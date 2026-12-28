@@ -1,6 +1,6 @@
-# Geigersoft.com — Full Site Content
+# Thomas Geiger Portfolio — Full Site Content
 
-> Extracted from source as of May 2026. Use this to cross-reference LinkedIn and resume for consistency.
+> Extracted from source as of December 2026. Use this to cross-reference LinkedIn and resume for consistency.
 
 ---
 
@@ -8,7 +8,7 @@
 
 **Nav links:** Home · Work · About · Contact
 
-**Brand mark:** GEIGERSOFT (with cyan dot)
+**Brand mark:** THOMAS GEIGER (with cyan dot)
 
 ---
 
@@ -16,12 +16,12 @@
 
 ### Hero
 
-**Label:** `// ai-tools-for-financial-services`
+**Label:** `// ai-mcp-voice-agent-developer`
 
 **Headline:** Production AI, Built to Ship.
 
 **Subheading:**
-MCP servers, voice AI agents, and SaaS platforms — engineered for insurance and financial services with 30 years of full-stack depth behind every deployment.
+AI agents, MCP servers, voice AI, and custom CRM platforms for SaaS, B2B, and professional-services businesses — with 30+ years of full-stack depth and deep experience in financial services and regulated industries.
 
 **CTAs:** See My Work · Get In Touch
 
@@ -30,8 +30,8 @@ MCP servers, voice AI agents, and SaaS platforms — engineered for insurance an
 | Category | Items |
 | :--- | :--- |
 | AI | Claude API · MCP Servers · RAG Pipelines |
-| Voice | SignalWire · SWAIG · Rime TTS |
-| Web | React · TypeScript · Vite |
+| Voice | Vapi · SignalWire · SWAIG · Rime TTS · Twilio |
+| Web | React · TypeScript · Vite · Supabase |
 | Domain | IUL · Insurance · Agent Tooling |
 
 **Past Clients (sidebar):** Ford Motor Co. · MetLife Japan · Genworth Financial · Willkie Farr
@@ -42,28 +42,31 @@ MCP servers, voice AI agents, and SaaS platforms — engineered for insurance an
 
 **Label:** `// what-i-build`
 
-**Headline:** Four production builds. One specialty.
+**Headline:** Selected builds. Honest about where each one stands.
 
-**Body:** Geigersoft is independent technical consulting focused on the intersection of AI and financial services. The builds below are live or in active development.
+**Body:** I'm Thomas Geiger, an independent software and AI consultant building AI agents, MCP servers, voice AI, and custom CRM platforms. My deepest domain experience is in financial services, insurance, and other regulated industries, and the same engineering approach carries over to general SaaS and business-automation work.
 
 **Project cards (summary):**
 
 | # | Name | Status | Stack |
 | :-- | :--- | :--- | :--- |
-| 01 | TTF Fast Start Voice Coach | POC | TypeScript · Node.js · SignalWire AgentBase SDK · Rime TTS |
-| 02 | IUL Pro Analyzer | IN DEVELOPMENT | TypeScript · Anthropic MCP · Claude API · Node.js |
-| 03 | ClearCount | IN BETA | React · TypeScript · shadcn/ui · Vitest · GitHub + Vercel |
-| 04 | Trusted Future / Horizon Capital | LIVE · ONGOING | React 18 · TypeScript · Vite · Vercel Postgres · Upstash Redis |
+| 01 | Horizon Capital Platform | Live · in daily production use | React 18 · TypeScript · Vite · Vercel Postgres · Upstash Redis |
+| 02 | ClearCount | Built SaaS product · in beta | React · TypeScript · shadcn/ui · Vitest · GitHub + Vercel |
+| 03 | Personal Call Screener (Vapi) | Active personal R&D · working v1 build | Vapi · Twilio · Vercel Serverless · Node.js · Supabase · Postgres |
+| 04 | IUL Pro Analyzer | Independent R&D / demo | TypeScript · Anthropic MCP · Claude API · Node.js |
+| 05 | TTF Fast Start Voice Coach | Working proof-of-concept / demo | TypeScript · Node.js · SignalWire AgentBase SDK · Rime TTS |
 
 **Card short descriptions:**
 
-*01 — TTF Fast Start Voice Coach:* AI voice agent that answers onboarding questions for new insurance agents over the phone. Custom RAG pipeline (markdown-aware chunking, TF-IDF retrieval) over 11 source documents, exposed to the LLM via SignalWire SWAIG. Demoed live at Mastermind Friday; Phase 2 roadmap includes CRM integration and pgvector.
+*01 — Horizon Capital Platform:* The Horizon Capital platform behind patriciageiger.com, built for a Trusted Future / Horizon Capital practice within Experior Financial Group serving a 500+ agent organization. ~40K LOC, 230 TypeScript modules, 23 Postgres migrations, 220+ commits over 16 months.
 
-*02 — IUL Pro Analyzer:* AI-powered MCP server with 25+ tools for Indexed Universal Life policy analysis, comparisons, and client consultation. Built on the Anthropic Claude API and Model Context Protocol.
+*02 — ClearCount:* Four-module financial clarity SaaS for insurance agents, CPAs, and consumers — commission tracking, household finance, CPA portal, and consumer onboarding. Local-first, ~12K+ LOC, 280 TypeScript/TSX modules.
 
-*03 — ClearCount:* Four-module financial clarity SaaS for insurance agents, CPAs, and consumers — commission tracking, household finance, CPA portal, and consumer onboarding. Local-first, ~12K+ LOC, 280 TypeScript/TSX modules.
+*03 — Personal Call Screener (Vapi):* AI phone screener built as personal R&D. Vapi voice assistants answer real inbound calls, and a secret-verified Vercel webhook routes each call by caller ID and lane, greets VIP callers by name, and applies screening and Busy-mode urgent rules. Not a sold commercial deployment.
 
-*04 — Trusted Future / Horizon Capital:* In-house technologist for an Experior Financial Group practice serving a 500+ agent organization. Horizon Capital platform: ~40K LOC, 230 TypeScript modules, 23 Postgres migrations, 220+ commits over 16 months.
+*04 — IUL Pro Analyzer:* AI-powered MCP server with 25+ tools for Indexed Universal Life policy analysis, comparisons, and client consultation. Built on the Anthropic Claude API and Model Context Protocol.
+
+*05 — TTF Fast Start Voice Coach:* AI voice agent that answers onboarding questions for new insurance agents over the phone. Custom RAG pipeline (markdown-aware chunking, TF-IDF retrieval) over 11 source documents, exposed to the LLM via SignalWire SWAIG. A working proof-of-concept / demo, not sold to Trusted Future. Demoed live at Mastermind Friday; Phase 2 roadmap includes CRM integration and pgvector.
 
 ---
 
@@ -104,7 +107,8 @@ Marketing and lead-generation site for an IUL and retirement planning practice i
 *Stack: React 18 · TypeScript · Vite · Tailwind CSS · shadcn/ui · Recharts · React Hook Form · Zod · Vercel*
 
 **Clarity Connect Psychiatry, PLLC** *(link: clarityconnectpllc.com)*
-Marketing and patient acquisition site for a telehealth psychiatric practice serving patients in North Carolina and Kansas. Multi-page React/TypeScript/Vite build with a provider bio and credentials section, a services overview covering eight mental health conditions (anxiety, depression, ADHD, bipolar disorder, PTSD, OCD), an educational resources section with long-form articles, and appointment scheduling integrated directly with the Headway platform. SEO-optimized with structured data schemas (LocalBusiness, MedicalService, Person, Breadcrumb), geo-targeting meta tags for NC and KS, and HIPAA-compliant Google Analytics 4 (IP anonymization, advertising features disabled, custom event tracking for appointment and contact interactions). Zod-validated forms and React Hook Form throughout.
+**Status:** Original site by Tom · later moved to WordPress
+Tom built the original marketing and patient acquisition site for this telehealth psychiatric practice serving patients in North Carolina and Kansas. It has since moved to WordPress under a separate vendor, and Tom does not currently maintain it. The original was a multi-page React/TypeScript/Vite build with a provider bio and credentials section, a services overview covering eight mental health conditions (anxiety, depression, ADHD, bipolar disorder, PTSD, OCD), an educational resources section with long-form articles, and appointment scheduling integrated directly with the Headway platform. SEO-optimized with structured data schemas (LocalBusiness, MedicalService, Person, Breadcrumb), geo-targeting meta tags for NC and KS, and HIPAA-compliant Google Analytics 4 (IP anonymization, advertising features disabled, custom event tracking for appointment and contact interactions). Zod-validated forms and React Hook Form throughout.
 *Stack: React 18 · TypeScript · Vite · Tailwind CSS · shadcn/ui · React Router · React Hook Form · Zod · React Helmet Async · GA4 · Vercel*
 
 ---
@@ -113,9 +117,9 @@ Marketing and patient acquisition site for a telehealth psychiatric practice ser
 
 **Label:** `// next-steps`
 
-**Headline:** Building something at the intersection of finance and AI?
+**Headline:** Building an AI agent, voice assistant, MCP server, or custom platform?
 
-**Body:** Available for technical engagements — particularly AI/LLM development, MCP server work, voice AI, and full-stack builds for financial services firms.
+**Body:** Available for technical engagements — AI/LLM development, MCP servers, voice AI, custom CRMs, and full-stack builds for SaaS, B2B, and professional-services businesses, including financial services.
 
 **Note:** `// Currently scheduling for Q3 2026 engagements`
 
@@ -127,73 +131,44 @@ Marketing and patient acquisition site for a telehealth psychiatric practice ser
 
 **Label:** `// work`
 
-**Headline:** Current builds. In production or actively shipping.
+**Headline:** Current builds. Labeled by where each one stands.
 
-**Body:** Four projects spanning voice AI, MCP servers, dual-audience SaaS, and a long-running agency relationship for an insurance practice — each a different angle on the same specialty.
+**Body:** Five builds spanning a live agent platform, SaaS, AI phone screening, an MCP server, and a voice AI proof-of-concept. Stages range from daily production use to beta, R&D, and demo.
 
 ---
 
-### Project 01: TTF Fast Start Voice Coach
+### Project 01: Horizon Capital Platform
 
-**Status:** POC complete · Phase 2 roadmap in progress
+**Status:** Live · in daily production use
 
 **Overview:**
-An AI voice agent that answers onboarding questions for new insurance agents over the phone. Designed for Team Trusted Future, a Trusted Future / Horizon Capital practice within the Experior Financial Group, to scale Fast Start program coaching without requiring 1:1 trainer time.
+In-house technologist for an Experior Financial Group practice serving an organization of 500+ insurance agents in the Indexed Universal Life space. The Horizon Capital platform (patriciageiger.com) is the flagship engineering deliverable — ~40K LOC, 230 TypeScript/TSX modules, 23 Postgres migrations, 220+ commits over 16 months.
 
 **What it does:**
-- Answers natural-language phone questions about the 90-day Fast Start program — training schedule, Top 25 prospecting system, Required-2 Protocol, invite scripts, product basics, and promotion ladder — by retrieving from 11 markdown source documents.
-- Implements a custom RAG pipeline: chunks docs by markdown headings (## / ###), builds an in-memory TF-IDF index with stopword filtering, and ranks results with squared IDF weighting to surface the most relevant chunk per query.
-- Defines a `search_documents` SWAIG tool the LLM calls during conversation; results are summarized in the agent's voice rather than read verbatim.
-- Configured a warm, concise voice persona with domain-specific speech hints (Experior, IUL, BTO, SFA, etc.) to improve transcription accuracy on industry jargon.
-- Auto-detects the local ngrok tunnel on startup and prints the authenticated SWML webhook URL for the SignalWire dashboard.
-- Captures every call as a JSON transcript with an LLM-generated post-call summary covering topics discussed and unanswered questions.
-- Enforces conversational boundaries — redirects commission, compliance, and client-specific questions to human trainers instead of fabricating answers.
+- Horizon Capital platform: Guardian Edge premium tier (11 smart agent-facing components), magic-link auth agent portal, UTM attribution on lead CRM, event RSVP and survey engine.
+- Serverless consolidation: reduced 30+ legacy endpoints to 12 Vercel Serverless functions backed by Vercel Postgres and Upstash Redis — $0 infrastructure cost at current scale.
+- Maintains patriciageiger.com — originated from a Lovable.dev scaffold, evolved to a production React/Vite/TypeScript codebase with CI/CD via GitHub + Vercel.
+- Produces IUL education content and interactive financial tools — compound interest calculators, 401(k) vs IUL comparisons, long-form blog content.
+- Designs and delivers Friday Night Mastermind curricula, blending business systems thinking with financial education.
+- Develops agent-facing software including the Agent Blueprint 2026 planning app — a React + Alpine.js wizard with localStorage persistence, pipeline math, and full design-system branding.
+- Designed the Trusted Future visual identity (Deep Navy / Warm Gold / Cream) and applies it across web, print, and presentation materials.
 
 **Stack:**
 
 | Layer | Technologies |
 | :--- | :--- |
-| Voice infrastructure | SignalWire AgentBase SDK · SWAIG · Rime TTS |
-| Backend | TypeScript · Node.js · ngrok |
-| Retrieval | Custom TF-IDF over markdown source docs |
+| Frontend | React 18 · TypeScript · Vite · Tailwind · shadcn/ui |
+| Backend | Vercel Serverless · Vercel Postgres · Upstash Redis · jose JWT |
+| Tooling | Vitest · GitHub · Vercel · Namecheap DNS |
 
 **Outcome:**
-Working POC that proves phone → AI persona → knowledge retrieval → on-brand response. Demoed live at a Friday Mastermind session and received positive reception from agents.
-
-**Phase 2 Roadmap:**
-CRM integration · caller-ID stage lookup · SMS document delivery · pgvector for vector retrieval · multi-tenant routing.
+Three years and counting. ~40K LOC, 230 TypeScript/TSX modules, 220+ commits. Active across web platform, content, software, and brand.
 
 ---
 
-### Project 02: IUL Pro Analyzer
+### Project 02: ClearCount
 
-**Status:** In Development
-
-**Overview:**
-An AI-powered MCP server purpose-built for Indexed Universal Life policy analysis, comparison, and client consultation. Twenty-five-plus tools spanning policy projections, side-by-side comparisons, consultation flows, and automated presentation generation.
-
-**What it does:**
-- Loads carrier illustrations and policy data into structured, queryable form.
-- Runs side-by-side comparisons across multiple policy designs.
-- Produces client-ready presentation materials from raw illustration data.
-- Exposes 25+ specialized tools through the Model Context Protocol so any MCP-compatible client (including Claude Desktop) can drive analysis through natural-language conversation.
-
-**Stack:**
-
-| Layer | Technologies |
-| :--- | :--- |
-| AI | Anthropic Claude API · Model Context Protocol |
-| Backend | TypeScript · Node.js |
-| Domain | Indexed Universal Life policy mechanics |
-
-**Outcome:**
-Active development. Currently exploring SaaS deployment at iulproanalyzer.com with active beta testing inside Patricia Geiger's practice.
-
----
-
-### Project 03: ClearCount
-
-**Status:** In Beta
+**Status:** Built SaaS product · in beta
 
 **Overview:**
 A four-module financial clarity SaaS platform built for insurance agents, CPAs, and individual consumers. Local-first architecture keeps data on the user's machine until they explicitly export — ~12K+ LOC across 280 TypeScript/TSX modules.
@@ -220,31 +195,90 @@ Currently in private beta with insurance agents and a small consumer cohort. ~12
 
 ---
 
-### Project 04: Trusted Future / Horizon Capital
+### Project 03: Personal Call Screener (Vapi)
 
-**Status:** Live · Ongoing
+**Status:** Active personal R&D · working v1 build
 
 **Overview:**
-In-house technologist for an Experior Financial Group practice serving an organization of 500+ insurance agents in the Indexed Universal Life space. The Horizon Capital platform is the flagship engineering deliverable — ~40K LOC, 230 TypeScript/TSX modules, 23 Postgres migrations, 220+ commits over 16 months.
+An AI phone screener and active personal R&D / working v1 build — not a sold commercial deployment. Vapi voice assistants answer real inbound calls on one number, and a secret-verified Vercel webhook (api/vapi-webhook.js) routes each call by caller ID and lane.
 
 **What it does:**
-- Horizon Capital platform: Guardian Edge premium tier (11 smart agent-facing components), magic-link auth agent portal, UTM attribution on lead CRM, event RSVP and survey engine.
-- Serverless consolidation: reduced 30+ legacy endpoints to 12 Vercel Serverless functions backed by Vercel Postgres and Upstash Redis — $0 infrastructure cost at current scale.
-- Maintains patriciageiger.com — originated from a Lovable.dev scaffold, evolved to a production React/Vite/TypeScript codebase with CI/CD via GitHub + Vercel.
-- Produces IUL education content and interactive financial tools — compound interest calculators, 401(k) vs IUL comparisons, long-form blog content.
-- Designs and delivers Friday Night Mastermind curricula, blending business systems thinking with financial education.
-- Develops agent-facing software including the Agent Blueprint 2026 planning app — a React + Alpine.js wizard with localStorage persistence, pipeline math, and full design-system branding.
-- Designed the Trusted Future visual identity (Deep Navy / Warm Gold / Cream) and applies it across web, print, and presentation materials.
+- Vapi voice assistants answer real inbound calls on one number.
+- Secret-verified Vercel webhook (api/vapi-webhook.js) routes calls by caller ID and lane.
+- Greets VIP callers by name and applies screening and Busy-mode urgent rules.
+- Tool calls for client/job lookup and Postgres full-text-search knowledge-base search.
+- Saves transcripts and Vapi summaries to a Supabase/Postgres call log with a summary-first web inbox.
+- Demo lanes cover trades, psychiatry front-desk, and law/insurance offices.
+- Includes a Twilio scheduling-link text-back endpoint.
 
 **Stack:**
 
 | Layer | Technologies |
 | :--- | :--- |
-| Frontend | React 18 · TypeScript · Vite · Tailwind · shadcn/ui |
-| Backend | Vercel Serverless · Vercel Postgres · Upstash Redis · jose JWT |
-| Tooling | Vitest · GitHub · Vercel · Namecheap DNS |
+| Voice | Vapi · Twilio |
+| Backend | Vercel serverless webhook · Node.js |
+| Data | Supabase · Postgres (full-text search) |
 
-**Outcome:** Three years and counting. ~40K LOC, 230 TypeScript/TSX modules, 220+ commits. Active across web platform, content, software, and brand.
+**Outcome:**
+Working v1 build used for personal R&D and demos. Not a sold commercial deployment.
+
+---
+
+### Project 04: IUL Pro Analyzer
+
+**Status:** Independent R&D / demo
+
+**Overview:**
+An AI-powered MCP server purpose-built for Indexed Universal Life policy analysis, comparison, and client consultation. Twenty-five-plus tools spanning policy projections, side-by-side comparisons, consultation flows, and automated presentation generation.
+
+**What it does:**
+- Loads carrier illustrations and policy data into structured, queryable form.
+- Runs side-by-side comparisons across multiple policy designs.
+- Produces client-ready presentation materials from raw illustration data.
+- Exposes 25+ specialized tools through the Model Context Protocol so any MCP-compatible client (including Claude Desktop) can drive analysis through natural-language conversation.
+
+**Stack:**
+
+| Layer | Technologies |
+| :--- | :--- |
+| AI | Anthropic Claude API · Model Context Protocol |
+| Backend | TypeScript · Node.js |
+| Domain | Indexed Universal Life policy mechanics |
+
+**Outcome:**
+Independent R&D / demo, exercised in beta testing inside Patricia Geiger's practice. Not sold to Trusted Future.
+
+---
+
+### Project 05: TTF Fast Start Voice Coach
+
+**Status:** Working proof-of-concept / demo
+
+**Overview:**
+An AI voice agent that answers onboarding questions for new insurance agents over the phone. Designed for Team Trusted Future, a Trusted Future / Horizon Capital practice within the Experior Financial Group, to scale Fast Start program coaching without requiring 1:1 trainer time.
+
+**What it does:**
+- Answers natural-language phone questions about the 90-day Fast Start program — training schedule, Top 25 prospecting system, Required-2 Protocol, invite scripts, product basics, and promotion ladder — by retrieving from 11 markdown source documents.
+- Implements a custom RAG pipeline: chunks docs by markdown headings (## / ###), builds an in-memory TF-IDF index with stopword filtering, and ranks results with squared IDF weighting to surface the most relevant chunk per query.
+- Defines a search_documents SWAIG tool the LLM calls during conversation; results are summarized in the agent's voice rather than read verbatim.
+- Configured a warm, concise voice persona with domain-specific speech hints (Experior, IUL, BTO, SFA, etc.) to improve transcription accuracy on industry jargon.
+- Auto-detects the local ngrok tunnel on startup and prints the authenticated SWML webhook URL for the SignalWire dashboard.
+- Captures every call as a JSON transcript with an LLM-generated post-call summary covering topics discussed and unanswered questions.
+- Enforces conversational boundaries — redirects commission, compliance, and client-specific questions to human trainers instead of fabricating answers.
+
+**Stack:**
+
+| Layer | Technologies |
+| :--- | :--- |
+| Voice infrastructure | SignalWire AgentBase SDK · SWAIG · Rime TTS |
+| Backend | TypeScript · Node.js · ngrok |
+| Retrieval | Custom TF-IDF over markdown source docs |
+
+**Outcome:**
+A working proof-of-concept / demo, not sold to Trusted Future. It proves phone → AI persona → knowledge retrieval → on-brand response. Demoed live at a Friday Mastermind session and received positive reception from agents.
+
+**Phase 2 Roadmap:**
+CRM integration · caller-ID stage lookup · SMS document delivery · pgvector for vector retrieval · multi-tenant routing.
 
 ---
 
@@ -257,7 +291,7 @@ In-house technologist for an Experior Financial Group practice serving an organi
 **Headline:** 30 years of building. Three decades of shipping.
 
 **Body:**
-I'm Thomas Geiger — a senior software engineer based in Raleigh, NC. I've spent three decades shipping production software across enterprise, regulated industries, and now AI for financial services. Geigersoft is how I do that work today: independent, hands-on, and deeply technical.
+I'm Thomas Geiger — an independent software and AI consultant based in Raleigh, NC. I've spent three decades shipping production software, and now build AI agents, MCP servers, voice AI, and custom CRM platforms for SaaS, B2B, and professional-services businesses. Independent, hands-on, and deeply technical.
 
 ---
 
@@ -271,7 +305,7 @@ The next two decades were enterprise full-stack work spanning C++, .NET, Angular
 
 Along the way I founded multiple ventures, including a software consultancy specializing in FDA 21 CFR Part 11–compliant pharmaceutical applications. Regulated industries taught me how to think about provenance, signatures, and the audit trail beneath everything an application does.
 
-Today, Geigersoft is focused at the intersection of AI and financial services — building MCP servers, voice agents, and SaaS platforms backed by deep insurance domain expertise. The tools change. The discipline of shipping real, trustworthy software does not.
+Today, I work as an independent software and AI consultant, building AI agents, MCP servers, voice AI, and custom CRM platforms for SaaS, B2B, and professional-services businesses — backed by deep experience in financial services, insurance, and regulated industries. The tools change. The discipline of shipping real, trustworthy software does not.
 
 ---
 
@@ -282,13 +316,13 @@ Today, Geigersoft is focused at the intersection of AI and financial services �
 **Headline:** Core capabilities.
 
 **AI & LLM Engineering**
-Claude API integration, prompt engineering, agentic workflows. Built and shipped MCP servers including a 25-tool IUL policy analysis platform. Daily user of Claude Code and AI-augmented development workflows.
+Claude API integration, prompt engineering, agentic workflows. Voice AI with Vapi, Twilio, and SignalWire. Built MCP servers including a 25+ tool IUL policy analysis server (independent R&D / demo). Daily user of Claude Code and AI-augmented development workflows.
 
 **Modern Web Development**
 React, Next.js, Vue, Astro, TypeScript, Tailwind CSS. Vercel and GitHub-based CI/CD. Rapid prototyping with Lovable.dev. Deep Angular experience (v5–v17) including Material, NGRX, and RxJS.
 
 **Backend & Enterprise**
-.NET / C# / ASP.NET MVC / Web API, Node.js, Python. REST and OData API design. SQL Server, Azure SQL, MongoDB, RavenDB.
+.NET / C# / ASP.NET MVC / Web API, Node.js, Python, Supabase. REST and OData API design. SQL Server, Azure SQL, MongoDB, RavenDB.
 
 **Cloud & DevOps**
 Azure, AWS, Vercel. GitHub Actions, Azure DevOps, Jenkins. Docker.
@@ -348,7 +382,7 @@ I aim for senior-grade collaboration: direct, kind, focused on outcomes. No thea
 **Headline:** Let's talk.
 
 **Body:**
-Available for AI/LLM development, MCP server work, voice AI engineering, and full-stack builds for financial services firms. Also open to senior engineering and technical leadership roles.
+Available for AI/LLM development, MCP servers, voice AI, custom CRM platforms, and full-stack builds for SaaS, B2B, and professional-services businesses, including financial services. Also open to senior engineering and technical leadership roles.
 
 ---
 
@@ -356,8 +390,7 @@ Available for AI/LLM development, MCP server work, voice AI engineering, and ful
 
 | Channel | Info |
 | :--- | :--- |
-| Email | tom.geiger@me.com |
-| Phone | (919) 271-0609 |
+| Email | thomasgeigernc@gmail.com |
 | Location | Raleigh, NC |
 
 ### Elsewhere
@@ -377,4 +410,4 @@ Thomas Geiger · 30+ Years Full-Stack
 
 Links: LinkedIn · GitHub · Email
 
-geigersoft.com · © 2026 Geigersoft Consulting
+geiger-soft-ai.vercel.app · © 2026 Thomas Geiger
