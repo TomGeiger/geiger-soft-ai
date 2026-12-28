@@ -1,41 +1,10 @@
-import { useState } from "react";
 import { Layout } from "@/components/Layout";
 import { NodeGraph } from "@/components/NodeGraph";
 import { TerminalLabel } from "@/components/TerminalLabel";
-import { CtaButton } from "@/components/CtaButton";
-import { toast } from "sonner";
+
+const labelCls = "font-mono text-[11px] uppercase tracking-[0.18em] text-foreground/60";
 
 const Contact = () => {
-  const [submitting, setSubmitting] = useState(false);
-  const [form, setForm] = useState({ name: "", email: "", company: "", message: "" });
-
-  const onSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!form.name || !form.email || !form.message) {
-      toast.error("Please fill in name, email, and message.");
-      return;
-    }
-    setSubmitting(true);
-    try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form),
-      });
-      if (!res.ok) throw new Error();
-      toast.success("Message sent — I'll be in touch within one business day.");
-      setForm({ name: "", email: "", company: "", message: "" });
-    } catch {
-      toast.error("Something went wrong. Try emailing thomasgeigernc@gmail.com directly.");
-    } finally {
-      setSubmitting(false);
-    }
-  };
-
-  const fieldCls =
-    "w-full bg-transparent border hairline-strong px-4 py-3.5 text-foreground placeholder:text-foreground/40 font-sans text-sm outline-none focus:border-accent transition-colors rounded-sm";
-  const labelCls = "font-mono text-[11px] uppercase tracking-[0.18em] text-foreground/60";
-
   return (
     <Layout>
       <section className="relative border-b hairline overflow-hidden">
@@ -53,66 +22,40 @@ const Contact = () => {
       </section>
 
       <section className="container py-12 lg:py-14">
-        <div className="grid gap-16 lg:grid-cols-12">
+        <div className="grid gap-12 md:grid-cols-2 lg:gap-16">
           {/* Direct */}
-          <div className="lg:col-span-5 space-y-12">
-            <div>
-              <p className={labelCls}>Direct</p>
-              <ul className="mt-6 space-y-4">
-                <li className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b hairline pb-3">
-                  <span className="font-mono text-xs uppercase tracking-[0.16em] text-foreground/45">Email</span>
-                  <a href="mailto:thomasgeigernc@gmail.com" className="text-foreground hover:text-accent transition-colors">thomasgeigernc@gmail.com</a>
-                </li>
-                <li className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b hairline pb-3">
-                  <span className="font-mono text-xs uppercase tracking-[0.16em] text-foreground/45">Location</span>
-                  <span className="text-foreground">Raleigh, NC</span>
-                </li>
-              </ul>
-            </div>
-
-            <div>
-              <p className={labelCls}>Elsewhere</p>
-              <ul className="mt-6 space-y-4">
-                <li className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b hairline pb-3">
-                  <span className="font-mono text-xs uppercase tracking-[0.16em] text-foreground/45">LinkedIn</span>
-                  <a href="https://www.linkedin.com/in/tomgeigernc" target="_blank" rel="noreferrer" className="text-foreground hover:text-accent transition-colors">linkedin.com/in/tomgeigernc</a>
-                </li>
-                <li className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b hairline pb-3">
-                  <span className="font-mono text-xs uppercase tracking-[0.16em] text-foreground/45">GitHub</span>
-                  <a href="https://github.com/TomGeiger" target="_blank" rel="noreferrer" className="text-foreground hover:text-accent transition-colors">github.com/TomGeiger</a>
-                </li>
-              </ul>
-            </div>
+          <div>
+            <p className={labelCls}>Direct</p>
+            <ul className="mt-6 space-y-4">
+              <li className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b hairline pb-3">
+                <span className="font-mono text-xs uppercase tracking-[0.16em] text-foreground/45">Email</span>
+                <a href="mailto:thomasgeigernc@gmail.com" className="text-foreground hover:text-accent transition-colors">thomasgeigernc@gmail.com</a>
+              </li>
+              <li className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b hairline pb-3">
+                <span className="font-mono text-xs uppercase tracking-[0.16em] text-foreground/45">Location</span>
+                <span className="text-foreground">Raleigh, NC</span>
+              </li>
+            </ul>
           </div>
 
-          {/* Form */}
-          <form onSubmit={onSubmit} className="lg:col-span-7 border hairline p-8 lg:p-10 bg-surface space-y-6">
-            <div>
-              <label htmlFor="name" className={labelCls}>Name</label>
-              <input id="name" required className={`${fieldCls} mt-2`} value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} />
-            </div>
-            <div>
-              <label htmlFor="email" className={labelCls}>Email</label>
-              <input id="email" type="email" required className={`${fieldCls} mt-2`} value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} />
-            </div>
-            <div>
-              <label htmlFor="company" className={labelCls}>Company <span className="text-foreground/40 normal-case tracking-normal">(optional)</span></label>
-              <input id="company" className={`${fieldCls} mt-2`} value={form.company} onChange={(e) => setForm({ ...form, company: e.target.value })} />
-            </div>
-            <div>
-              <label htmlFor="message" className={labelCls}>What can I help with?</label>
-              <textarea id="message" required rows={6} className={`${fieldCls} mt-2 resize-y`} value={form.message} onChange={(e) => setForm({ ...form, message: e.target.value })} />
-            </div>
-            <div className="pt-2">
-              <CtaButton type="submit" onClick={() => { /* native form submit handles it */ }}>
-                {submitting ? "Sending…" : "Send Message"}
-              </CtaButton>
-            </div>
-            <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-foreground/45">
-              // typical response time: within one business day
-            </p>
-          </form>
+          {/* Elsewhere */}
+          <div>
+            <p className={labelCls}>Elsewhere</p>
+            <ul className="mt-6 space-y-4">
+              <li className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b hairline pb-3">
+                <span className="font-mono text-xs uppercase tracking-[0.16em] text-foreground/45">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/tomgeigernc" target="_blank" rel="noreferrer" className="text-foreground hover:text-accent transition-colors">linkedin.com/in/tomgeigernc</a>
+              </li>
+              <li className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b hairline pb-3">
+                <span className="font-mono text-xs uppercase tracking-[0.16em] text-foreground/45">GitHub</span>
+                <a href="https://github.com/TomGeiger" target="_blank" rel="noreferrer" className="text-foreground hover:text-accent transition-colors">github.com/TomGeiger</a>
+              </li>
+            </ul>
+          </div>
         </div>
+        <p className="mt-12 font-mono text-[11px] uppercase tracking-[0.18em] text-foreground/45">
+          // typical response time: within one business day
+        </p>
       </section>
 
       {/* Closing visual */}

@@ -20,7 +20,7 @@ A four-page portfolio site for [Thomas Geiger](https://www.linkedin.com/in/tomge
 - `/` — Home with current builds, capabilities, and recent engagements
 - `/work` — Deep-dive on five builds (Horizon Capital Platform, ClearCount, Personal Call Screener, IUL Pro Analyzer, TTF Fast Start Voice Coach)
 - `/about` — Career arc, core capabilities, education, and working philosophy
-- `/contact` — Direct contact info plus a contact form
+- `/contact` — Direct email, location, LinkedIn, and GitHub
 
 ---
 
@@ -111,7 +111,7 @@ geiger-soft-ai.vercel.app
 
 ### Environment variables
 
-- `RESEND_API_KEY` — server-only, used by `api/contact.ts`; set in Vercel Project Settings → Environment Variables
+None required.
 
 ---
 
@@ -138,7 +138,6 @@ geiger-soft-ai/
 
 - [x] **v1.0** — Initial four-page site
 - [ ] **v1.1** — Centered Capabilities grid (About page)
-- [x] **v1.2** — Wire up the contact form (Resend)
 - [ ] **v1.3** — OG image and meta tags for link previews
 - [ ] **v2.0** — Add a writing/insights section (long-form posts on AI/MCP work)
 - [ ] **v2.1** — Case studies for completed engagements
